@@ -1,0 +1,4 @@
+2025-11-05 16:43:09,315 | INFO | embedding_service | Indexed 2 chunks for user c6c004ec-dd62-4bea-9b87-cae47273f144 in document 7d24c769-da9d-4551-90df-8f8b3a1d6920
+2025-11-05 16:44:01,492 | INFO | embedding_service | Indexed 4 chunks for user c6c004ec-dd62-4bea-9b87-cae47273f144 in document da9701d5-c241-4c78-9a54-0c01348de91c
+2025-11-05 16:44:37,578 | INFO | embedding_service | Indexed 4 chunks for user c6c004ec-dd62-4bea-9b87-cae47273f144 in document 4f14de7c-eb47-4cbf-834c-fd32ce6db97a
+2025-11-05 16:48:14,918 | INFO | embedding_service | Indexed 4 chunks for user d8fbd956-ea72-4c31-9269-274b74be668f in document 96a5ec62-3076-469e-b617-d59f498bd304
